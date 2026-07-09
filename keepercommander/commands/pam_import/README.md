@@ -849,7 +849,7 @@ Workflow controls how privileged access to a resource is gated: how many approva
 				"host": "127.0.0.8",
 				"port": "27017",
 				"use_ssl": true,
-				"users": [{"type": "pamUser","login": "pamuser2","password": "p4mus3r2!"}]
+				"users": [{"type": "pamUser","login": "pamuser2","password": "*****"}]
 			}
 		]
 	}
@@ -923,7 +923,7 @@ Workflow controls how privileged access to a resource is gated: how many approva
 				"host": "127.0.0.8",
 				"port": "636",
 				"use_ssl": true,
-				"users": [{"type": "pamUser","login": "pamuser2","password": "p4mus3r2!"}]
+				"users": [{"type": "pamUser","login": "pamuser2","password": "*****"}]
 			}
 		]
 	}
@@ -1001,7 +1001,7 @@ Workflow controls how privileged access to a resource is gated: how many approva
 				"type": "login",
 				"title": "rbi_hotmail_user1",
 				"login": "user1@hotmail.com",
-				"password": "User1Pa$$w0rd!",
+				"password": "*****",
 				"otp": "otpauth://totp/Example:alice@example.com?secret=JBSWY3DPEHPK3PXP&issuer=ExampleApp"
 			}
 		]
@@ -1021,7 +1021,7 @@ Workflow controls how privileged access to a resource is gated: how many approva
 				"title": "PAM User1 - general rotation",
 				"notes": "PAM User1 Notes",
 				"login": "pamuser1",
-				"password": "pamuser1Pa$$w0rd!",
+				"password": "*****",
 				"private_pem_key": "-----BEGIN RSA PRIVATE KEY-----\n-----END RSA PRIVATE KEY-----",
 				"distinguished_name": "User1 Distinguished Name",
 				"connect_database": "user1_connect_db1",
@@ -1040,7 +1040,7 @@ Workflow controls how privileged access to a resource is gated: how many approva
 				"type": "pamUser",
 				"title": "PAM User2 - iam_user rotation",
 				"login": "pamuser2",
-				"password": "pamuser2Pa$$w0rd!",
+				"password": "*****",
 				"rotation_settings": {
 					"rotation": "iam_user",
 					"enabled": "on",
@@ -1052,7 +1052,7 @@ Workflow controls how privileged access to a resource is gated: how many approva
 				"type": "pamUser",
 				"title": "PAM User3 - scripts_only rotation (NOOP)",
 				"login": "pamuser3",
-				"password": "pamuser3Pa$$w0rd!",
+				"password": "*****",
 				"rotation_settings": {
 					"rotation": "scripts_only",
 					"enabled": "on",
